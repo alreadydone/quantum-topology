@@ -1,8 +1,8 @@
 /-
 The limit of the integral of a framed knot and its push-offs.
 -/
-import Canon.Lemmas.Kontsevich.Pushoff.Exponential
-import Canon.Lemmas.Kontsevich.Pushoff.Limit
+import Canon.Lemmas.Kontsevich.KnotPushoff.Exponential
+import Canon.Lemmas.Kontsevich.KnotPushoff.Limit
 
 /-!
 # The limit of the integral of a framed knot and its push-offs

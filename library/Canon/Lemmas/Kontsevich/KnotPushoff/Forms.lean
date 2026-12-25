@@ -1,7 +1,7 @@
 /-
 The forms of the chords between a knot and a disjoint copy of it are integrable.
 -/
-import Canon.Lemmas.Kontsevich.Pushoff.Defs
+import Canon.Lemmas.Kontsevich.KnotPushoff.Defs
 import Canon.Lemmas.Kontsevich.Invariance.EdgeForms
 import Canon.Lemmas.Kontsevich.Invariance.WordIntegrable
 import Mathlib.MeasureTheory.Function.JacobianOneDim

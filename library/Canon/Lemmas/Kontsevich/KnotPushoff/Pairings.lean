@@ -2,8 +2,8 @@
 The pairings of a knot and its push-off, and the words of pairs of edges.
 -/
 import Canon.Kontsevich.PreliminaryFramed
-import Canon.Lemmas.Kontsevich.Pushoff.Forms
-import Canon.Lemmas.Kontsevich.Pushoff.Measurable
+import Canon.Lemmas.Kontsevich.KnotPushoff.Forms
+import Canon.Lemmas.Kontsevich.KnotPushoff.Measurable
 import Canon.Lemmas.Kontsevich.Invariance.EdgeChords
 import Canon.Lemmas.Kontsevich.Invariance.RegularLevels
 

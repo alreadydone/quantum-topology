@@ -1,7 +1,7 @@
 /-
 The linking number of two knots as a sum of integrals over the heights of their edges.
 -/
-import Canon.Lemmas.Kontsevich.Pushoff.Concentration
+import Canon.Lemmas.Kontsevich.KnotPushoff.Concentration
 import Canon.Lemmas.Knot.GaussLinking
 
 /-!

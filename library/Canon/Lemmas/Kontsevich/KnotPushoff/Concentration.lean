@@ -1,8 +1,8 @@
 /-
 The linking integral of two stretched knots is carried by the pairs of points of equal height.
 -/
-import Canon.Lemmas.Kontsevich.Pushoff.ArcIntegral
-import Canon.Lemmas.Kontsevich.Pushoff.Peak
+import Canon.Lemmas.Kontsevich.KnotPushoff.ArcIntegral
+import Canon.Lemmas.Kontsevich.KnotPushoff.Peak
 
 /-!
 # The pairs of points of equal height

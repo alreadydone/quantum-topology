@@ -1,7 +1,7 @@
 /-
 Integrals along a knot as sums of integrals over the heights of its edges.
 -/
-import Canon.Lemmas.Kontsevich.Pushoff.Forms
+import Canon.Lemmas.Kontsevich.KnotPushoff.Forms
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 
 /-!

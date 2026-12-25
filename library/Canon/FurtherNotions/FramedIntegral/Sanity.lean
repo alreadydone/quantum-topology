@@ -6,7 +6,7 @@ import Canon.FurtherNotions.FramedIntegral
 import Canon.Kontsevich.Framed.Sanity
 import Canon.Kontsevich.PreliminaryFramed.Sanity
 import Canon.Knot.SelfLinking.Sanity
-import Canon.Lemmas.Kontsevich.Pushoff.FramedLimit
+import Canon.Lemmas.Kontsevich.KnotPushoff.FramedLimit
 import Canon.Lemmas.FurtherNotions.FramedIntegral.ConcentricFunctional
 import Canon.Lemmas.FurtherNotions.FramedIntegral.Functionals
 import Canon.Lemmas.FurtherNotions.FramedIntegral.ShearedCopies

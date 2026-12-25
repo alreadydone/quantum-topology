@@ -3,7 +3,7 @@ A series of chord diagrams on which the removal of a chord acts as a scalar is a
 its unframed part.
 -/
 import Canon.Lemmas.Kontsevich.FramedSplitting
-import Canon.Lemmas.Kontsevich.Pushoff.LeaveOut
+import Canon.Lemmas.Kontsevich.KnotPushoff.LeaveOut
 
 /-!
 # Series on which the removal of a chord acts as a scalar

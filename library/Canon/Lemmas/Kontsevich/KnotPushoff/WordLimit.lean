@@ -2,8 +2,8 @@
 The integrals of the words of chords between a knot and its push-offs, as the push-offs approach the
 knot.
 -/
-import Canon.Lemmas.Kontsevich.Pushoff.Majorant
-import Canon.Lemmas.Kontsevich.Pushoff.Measurable
+import Canon.Lemmas.Kontsevich.KnotPushoff.Majorant
+import Canon.Lemmas.Kontsevich.KnotPushoff.Measurable
 import Canon.Lemmas.Kontsevich.Invariance.EdgeDiagram
 import Canon.Lemmas.ChordDiagram.NeighbouringFeet
 import Canon.Lemmas.ChordDiagram.Order

@@ -1,7 +1,7 @@
 /-
 Chords near a critical point between a knot and its push-off: a guard, or an isolated chord.
 -/
-import Canon.Lemmas.Kontsevich.Pushoff.Defs
+import Canon.Lemmas.Kontsevich.KnotPushoff.Defs
 import Canon.Lemmas.Kontsevich.Invariance.EdgeChords
 import Canon.Lemmas.Kontsevich.Invariance.WordIntegrable
 import Canon.Lemmas.Analysis.PeriodicArcs

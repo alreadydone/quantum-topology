@@ -2,9 +2,9 @@
 The integral of a framed knot and its push-offs tends to the Kontsevich integral of the knot among
 unframed chord diagrams.
 -/
-import Canon.Lemmas.Kontsevich.Pushoff.FormBound
-import Canon.Lemmas.Kontsevich.Pushoff.WordLimit
-import Canon.Lemmas.Kontsevich.Pushoff.TermLimit
+import Canon.Lemmas.Kontsevich.KnotPushoff.FormBound
+import Canon.Lemmas.Kontsevich.KnotPushoff.WordLimit
+import Canon.Lemmas.Kontsevich.KnotPushoff.TermLimit
 
 /-!
 # The limit of the integral of a framed knot and its push-offs, among unframed chord diagrams

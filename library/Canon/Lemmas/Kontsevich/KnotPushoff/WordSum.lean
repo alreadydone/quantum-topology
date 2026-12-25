@@ -1,7 +1,7 @@
 /-
 The preliminary integral of a framed knot and its push-off as a sum over words of pairs of edges.
 -/
-import Canon.Lemmas.Kontsevich.Pushoff.Pairings
+import Canon.Lemmas.Kontsevich.KnotPushoff.Pairings
 import Canon.Lemmas.ChordDiagram.Order
 import Canon.Lemmas.ChordDiagram.Endpoints
 

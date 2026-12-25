@@ -1,13 +1,13 @@
 /-
 The integral of a framed knot and its push-off is an exponential times its unframed part.
 -/
-import Canon.Lemmas.Kontsevich.Pushoff.Deframing
-import Canon.Lemmas.Kontsevich.Pushoff.Family
-import Canon.Lemmas.Kontsevich.Pushoff.Linking
-import Canon.Lemmas.Kontsevich.Pushoff.Removal
-import Canon.Lemmas.Kontsevich.Pushoff.RemoveEndpoints
-import Canon.Lemmas.Kontsevich.Pushoff.SelfLinking
-import Canon.Lemmas.Kontsevich.Pushoff.Transversal
+import Canon.Lemmas.Kontsevich.KnotPushoff.Deframing
+import Canon.Lemmas.Kontsevich.KnotPushoff.Family
+import Canon.Lemmas.Kontsevich.KnotPushoff.Linking
+import Canon.Lemmas.Kontsevich.KnotPushoff.Removal
+import Canon.Lemmas.Kontsevich.KnotPushoff.RemoveEndpoints
+import Canon.Lemmas.Kontsevich.KnotPushoff.SelfLinking
+import Canon.Lemmas.Kontsevich.KnotPushoff.Transversal
 
 /-!
 # The framing factor of the integral of a framed knot and its push-off

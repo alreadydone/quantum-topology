@@ -2,7 +2,7 @@
 The framed Kontsevich integral of a framed knot is its unframed integral times an exponential: the
 proof.
 -/
-import Canon.Lemmas.Kontsevich.Pushoff.FramedLimit
+import Canon.Lemmas.Kontsevich.KnotPushoff.FramedLimit
 import Canon.Lemmas.FurtherNotions.FramedIntegral.Functionals
 import Canon.FurtherNotions.FramedIntegral.Statements
 

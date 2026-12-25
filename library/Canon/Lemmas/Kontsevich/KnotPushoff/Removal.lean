@@ -1,7 +1,7 @@
 /-
 The removal of a chord from the integral of a framed knot and its push-off.
 -/
-import Canon.Lemmas.Kontsevich.Pushoff.WordSum
+import Canon.Lemmas.Kontsevich.KnotPushoff.WordSum
 import Canon.Lemmas.Kontsevich.Milnor.Hierarchy.Insertion
 import Mathlib.LinearAlgebra.Dual.Lemmas
 

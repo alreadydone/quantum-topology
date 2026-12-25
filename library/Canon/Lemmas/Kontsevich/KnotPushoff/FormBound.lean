@@ -1,8 +1,8 @@
 /-
 The forms of the chords between a knot and its push-offs are bounded uniformly in the push-off.
 -/
-import Canon.Lemmas.Kontsevich.Pushoff.Forms
-import Canon.Lemmas.Kontsevich.Pushoff.Lipschitz
+import Canon.Lemmas.Kontsevich.KnotPushoff.Forms
+import Canon.Lemmas.Kontsevich.KnotPushoff.Lipschitz
 import Canon.Lemmas.Kontsevich.Invariance.PictureFamilyOfKnots
 
 /-!

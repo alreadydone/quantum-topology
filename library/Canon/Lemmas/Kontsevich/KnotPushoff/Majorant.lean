@@ -1,7 +1,7 @@
 /-
 An integrable majorant for the words of chords between a knot and its push-offs.
 -/
-import Canon.Lemmas.Kontsevich.Pushoff.Guard
+import Canon.Lemmas.Kontsevich.KnotPushoff.Guard
 import Canon.Lemmas.Analysis.GuardedProduct
 
 /-!

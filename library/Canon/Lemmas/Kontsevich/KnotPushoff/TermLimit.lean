@@ -2,9 +2,9 @@
 The limit of the integral of a framed knot and its push-offs, from the limits of the words.
 -/
 import Canon.Lemmas.Kontsevich.Invariance.BridgeMorse
-import Canon.Lemmas.Kontsevich.Pushoff.Family
-import Canon.Lemmas.Kontsevich.Pushoff.Transversal
-import Canon.Lemmas.Kontsevich.Pushoff.WordSum
+import Canon.Lemmas.Kontsevich.KnotPushoff.Family
+import Canon.Lemmas.Kontsevich.KnotPushoff.Transversal
+import Canon.Lemmas.Kontsevich.KnotPushoff.WordSum
 
 /-!
 # The limit of the integral of a framed knot and its push-offs

@@ -1,7 +1,7 @@
 /-
 The chord diagram of a word of chords between a knot and a copy of it, as a function of the heights.
 -/
-import Canon.Lemmas.Kontsevich.Pushoff.Defs
+import Canon.Lemmas.Kontsevich.KnotPushoff.Defs
 import Canon.Lemmas.Kontsevich.Invariance.EdgeSmooth
 import Canon.Lemmas.ChordDiagram.EndpointsOrder
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Order

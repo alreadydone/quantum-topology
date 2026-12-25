@@ -2,7 +2,7 @@
 Removing a chord from the chord diagram of a configuration of chords.
 -/
 import Canon.ChordDiagram.Endpoints
-import Canon.Lemmas.Kontsevich.Pushoff.LeaveOut
+import Canon.Lemmas.Kontsevich.KnotPushoff.LeaveOut
 
 /-!
 # Removing a chord from a configuration of chords
